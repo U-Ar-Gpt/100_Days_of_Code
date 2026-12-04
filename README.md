@@ -67,7 +67,5 @@ During this activity, I practised different programming concepts, including:
 ---
 
 <p align="center">
-  <b>Completed as part of the UPES academic activity.</b>
-  <br><br>
   <i>Learning step by step, one program at a time. 🚀</i>
 </p>
